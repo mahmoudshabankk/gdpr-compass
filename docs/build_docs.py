@@ -142,13 +142,14 @@ def slides_html():
 
     S.append(f"<section><h3>Technical architecture</h3><div class='arch'>{SVG}</div></section>")
 
-    S.append("""<section class='demo'><h3>Live demo</h3><ol>
+    S.append(f"""<section class='demo'><h3>Live demo</h3><ol>
 <li>"How quickly must a company notify the supervisory authority after a personal data breach?"</li>
 <li>"Our customer password database was stolen but it was strongly encrypted. Do we have to email every customer?"</li>
 <li>Turkish: "Kişisel veri ihlali denetim makamına kaç saat içinde bildirilmelidir?"</li>
 <li>Out of scope: "What fines does the EU AI Act set for prohibited AI practices?"</li>
 <li>Same question with "No retrieval" and with "BM25 only"</li>
-<li>A new question from the audience</li></ol></section>""")
+<li>A new question from the audience</li></ol>
+<p class='note'>Recorded demo video: {html.escape(team['video'])}</p></section>""")
 
     types = ["direct", "paraphrase", "multilingual"]
     chart = bar_chart([r[m]["all"]["hit@5"] for m, _ in MODES], [l.replace(" (chosen)", "") for _, l in MODES], COLORS)

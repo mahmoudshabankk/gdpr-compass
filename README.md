@@ -6,6 +6,14 @@ GDPR Compass answers questions about the EU General Data Protection Regulation (
 in English, Turkish or Arabic. It answers **only from retrieved passages of the official text**, cites the article
 for every statement, shows the source passages, and declines questions the GDPR does not answer.
 
+## Demo video (2 min)
+
+[![GDPR Compass demo video](https://img.youtube.com/vi/J8PkZtW9hgM/hqdefault.jpg)](https://youtu.be/J8PkZtW9hgM)
+
+▶ https://youtu.be/J8PkZtW9hgM · Report: [docs/build/report.pdf](docs/build/report.pdf) · Slides: [docs/build/presentation.pdf](docs/build/presentation.pdf)
+
+## Architecture
+
 ![architecture](docs/architecture.svg)
 
 | Component | Choice | Runs |
