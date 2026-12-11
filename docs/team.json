@@ -1,0 +1,9 @@
+{
+  "group_no": "⟦Group No⟧",
+  "team_name": "⟦Team name⟧",
+  "repository": "⟦GitHub link⟧",
+  "video": "⟦Video link⟧",
+  "members": [
+    {"name": "Mahmoud Shaban", "id": "2309115976", "role": "Sole developer (all roles)", "component": "All components: corpus & chunking (src/ingest.py), embeddings & ChromaDB (src/index.py), hybrid retrieval & reranking (src/retriever.py), Gemini generation & grounding (src/generator.py, src/pipeline.py), Gradio UI (app.py), evaluation (eval/)", "report": "All sections (1–9)", "presentation": "Whole presentation, live demo and video"}
+  ]
+}

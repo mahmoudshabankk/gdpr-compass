@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#555;stroke-width:1.3;rx:8}
+      .os{fill:#e8f3ec;stroke:#2e7d4f}
+      .cl{fill:#fdeee6;stroke:#c2571a}
+      .ui{fill:#e8eef9;stroke:#2f5fb3}
+      .t{font-weight:600;font-size:14px}
+      .s{fill:#444;font-size:12px}
+      .ln{stroke:#444;stroke-width:1.4;fill:none;marker-end:url(#a)}
+      .zone{fill:none;stroke:#999;stroke-dasharray:6 5;rx:12}
+      .zl{fill:#777;font-size:12px;font-weight:600}
+    </style>
+  </defs>
+  <text x="20" y="30" font-size="20" font-weight="700">GDPR Compass – technical architecture</text>
+  <text x="20" y="50" class="s">Green = open-source model / library running locally on CPU · Orange = commercial cloud API · Blue = user interface</text>
+
+  <!-- zones -->
+  <rect class="zone" x="10" y="70" width="830" height="200"/>
+  <text class="zl" x="22" y="90">OFFLINE INDEXING (once, on the local machine: python -m src.ingest / src.index, or automatically at first start of app.py)</text>
+  <rect class="zone" x="10" y="290" width="830" height="400"/>
+  <text class="zl" x="22" y="310">ONLINE QUERY PATH (local machine, CPU)</text>
+  <rect class="zone" x="855" y="290" width="235" height="400"/>
+  <text class="zl" x="867" y="310">GOOGLE CLOUD (HTTPS)</text>
+
+  <!-- offline -->
+  <rect class="box" x="25" y="110" width="180" height="140"/>
+  <text class="t" x="35" y="133">GDPR official text</text>
+  <text class="s" x="35" y="153">Regulation (EU) 2016/679</text>
+  <text class="s" x="35" y="171">XHTML, EU Publications</text>
+  <text class="s" x="35" y="189">Office (CELEX 32016R0679)</text>
+  <text class="s" x="35" y="207">99 articles, 173 recitals</text>
+  <text class="s" x="35" y="225">data/raw/</text>
+
+  <rect class="box os" x="235" y="110" width="190" height="140"/>
+  <text class="t" x="245" y="133">Structure-aware chunker</text>
+  <text class="s" x="245" y="153">src/ingest.py (BeautifulSoup)</text>
+  <text class="s" x="245" y="171">1 chunk / article paragraph</text>
+  <text class="s" x="245" y="189">and / recital, ≤220 words,</text>
+  <text class="s" x="245" y="207">title header kept</text>
+  <text class="s" x="245" y="225">→ 626 chunks (chunks.jsonl)</text>
+
+  <rect class="box os" x="455" y="110" width="190" height="140"/>
+  <text class="t" x="465" y="133">Embedding model</text>
+  <text class="s" x="465" y="153">intfloat/multilingual-e5-small</text>
+  <text class="s" x="465" y="171">open-source, 118M params</text>
+  <text class="s" x="465" y="189">FP32, CPU, 384-dim</text>
+  <text class="s" x="465" y="207">"passage: " prefix</text>
+  <text class="s" x="465" y="225">src/index.py</text>
+
+  <rect class="box os" x="675" y="110" width="150" height="140"/>
+  <text class="t" x="685" y="133">Vector database</text>
+  <text class="s" x="685" y="153">ChromaDB (persistent)</text>
+  <text class="s" x="685" y="171">HNSW, cosine</text>
+  <text class="s" x="685" y="189">data/chroma/</text>
+  <text class="s" x="685" y="207">+ BM25 index built</text>
+  <text class="s" x="685" y="225">in memory at start</text>
+
+  <path class="ln" d="M205,180 H233"/>
+  <path class="ln" d="M425,180 H453"/>
+  <path class="ln" d="M645,180 H673"/>
+
+  <!-- online -->
+  <rect class="box ui" x="25" y="330" width="170" height="110"/>
+  <text class="t" x="35" y="353">User (browser)</text>
+  <text class="s" x="35" y="373">Gradio UI – app.py</text>
+  <text class="s" x="35" y="391">question (EN / TR / AR)</text>
+  <text class="s" x="35" y="409">method selector,</text>
+  <text class="s" x="35" y="427">faithfulness toggle</text>
+
+  <rect class="box os" x="235" y="325" width="175" height="62"/>
+  <text class="t" x="245" y="347">BM25 sparse search</text>
+  <text class="s" x="245" y="367">rank-bm25 · top-20</text>
+
+  <rect class="box os" x="235" y="400" width="175" height="62"/>
+  <text class="t" x="245" y="422">Dense search</text>
+  <text class="s" x="245" y="442">E5 "query:" → Chroma top-20</text>
+
+  <rect class="box os" x="445" y="360" width="160" height="70"/>
+  <text class="t" x="455" y="382">Hybrid fusion</text>
+  <text class="s" x="455" y="402">Reciprocal Rank Fusion</text>
+  <text class="s" x="455" y="420">k = 60</text>
+
+  <rect class="box os" x="640" y="345" width="190" height="100"/>
+  <text class="t" x="650" y="367">Cross-encoder reranker</text>
+  <text class="s" x="650" y="387">cross-encoder/mmarco-</text>
+  <text class="s" x="650" y="405">mMiniLMv2-L12-H384-v1</text>
+  <text class="s" x="650" y="423">open-source, FP32, CPU</text>
+  <text class="s" x="650" y="439">→ top-5 passages [S1..S5]</text>
+
+  <rect class="box cl" x="870" y="330" width="205" height="120"/>
+  <text class="t" x="880" y="353">Answer generator</text>
+  <text class="s" x="880" y="373">Gemini 3.5 Flash-Lite</text>
+  <text class="s" x="880" y="391">Google Gemini API (commercial)</text>
+  <text class="s" x="880" y="409">temperature 0</text>
+  <text class="s" x="880" y="427">grounded prompt: cite [S#],</text>
+  <text class="s" x="880" y="443">else NOT_IN_GDPR</text>
+
+  <rect class="box cl" x="870" y="500" width="205" height="100"/>
+  <text class="t" x="880" y="523">Faithfulness judge</text>
+  <text class="s" x="880" y="543">Gemini 3.5 Flash-Lite (LLM-as-judge)</text>
+  <text class="s" x="880" y="561">checks every claim against</text>
+  <text class="s" x="880" y="579">the retrieved passages</text>
+
+  <rect class="box" x="445" y="510" width="385" height="100"/>
+  <text class="t" x="455" y="533">Grounding checks + response (src/pipeline.py)</text>
+  <text class="s" x="455" y="553">citation parser: [S#] → article refs, invalid citations flagged</text>
+  <text class="s" x="455" y="571">abstention detection (NOT_IN_GDPR)</text>
+  <text class="s" x="455" y="589">timing per step, tokens, cost per query</text>
+
+  <rect class="box ui" x="25" y="510" width="380" height="100"/>
+  <text class="t" x="35" y="533">Result shown to the user</text>
+  <text class="s" x="35" y="553">answer with article citations · faithfulness badge</text>
+  <text class="s" x="35" y="571">source passages (score, BM25/dense ranks, cited ones marked)</text>
+  <text class="s" x="35" y="589">latency per step, tokens, cost</text>
+
+  <!-- flows -->
+  <path class="ln" d="M195,370 H233"/>
+  <path class="ln" d="M195,410 H233"/>
+  <path class="ln" d="M410,356 L443,385"/>
+  <path class="ln" d="M410,431 L443,405"/>
+  <path class="ln" d="M605,395 H638"/>
+  <path class="ln" d="M830,390 H868"/>
+  <path class="ln" d="M972,450 V498"/>
+  <path class="ln" d="M870,550 H832"/>
+  <path class="ln" d="M445,560 H407"/>
+  <path class="ln" d="M750,250 V275 H322 V323" stroke-dasharray="4 4"/>
+  <path class="ln" d="M750,250 V275 H335 V398" stroke-dasharray="4 4"/>
+  <text class="s" x="440" y="270">indexes loaded at start</text>
+  <path class="ln" d="M110,330 V283 H860 V340 H868" stroke-dasharray="4 4" stroke="#c2571a"/>
+  <text class="s" x="590" y="279" fill="#c2571a">"No retrieval" baseline: question → Gemini directly</text>
+  <path class="ln" d="M110,440 V508"/>
+</svg>

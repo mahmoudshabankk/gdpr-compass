@@ -1,0 +1,2926 @@
+{
+  "summary": {
+    "hybrid_rerank": {
+      "all": {
+        "n": 50,
+        "hit@1": 0.72,
+        "hit@3": 0.88,
+        "hit@5": 0.9,
+        "mrr@10": 0.7906666666666666,
+        "latency_mean_s": 1.2275824359981926,
+        "latency_p95_s": 1.5741469000058714
+      },
+      "direct": {
+        "n": 38,
+        "hit@1": 0.7368421052631579,
+        "hit@3": 0.9473684210526315,
+        "hit@5": 0.9736842105263158,
+        "mrr@10": 0.8298245614035088,
+        "latency_mean_s": 1.218657857893528,
+        "latency_p95_s": 1.5741469000058714
+      },
+      "paraphrase": {
+        "n": 7,
+        "hit@1": 0.5714285714285714,
+        "hit@3": 0.5714285714285714,
+        "hit@5": 0.5714285714285714,
+        "mrr@10": 0.5714285714285714,
+        "latency_mean_s": 1.2244546571393065,
+        "latency_p95_s": 1.34666159999324
+      },
+      "multilingual": {
+        "n": 5,
+        "hit@1": 0.8,
+        "hit@3": 0.8,
+        "hit@5": 0.8,
+        "mrr@10": 0.8,
+        "latency_mean_s": 1.299788119996083,
+        "latency_p95_s": 1.3860579999891343
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 50,
+        "hit@1": 0.52,
+        "hit@3": 0.78,
+        "hit@5": 0.8,
+        "mrr@10": 0.6528333333333333,
+        "latency_mean_s": 0.018426862000196706,
+        "latency_p95_s": 0.026269499998306856
+      },
+      "direct": {
+        "n": 38,
+        "hit@1": 0.6052631578947368,
+        "hit@3": 0.868421052631579,
+        "hit@5": 0.8947368421052632,
+        "mrr@10": 0.7467105263157895,
+        "latency_mean_s": 0.018444023684423883,
+        "latency_p95_s": 0.026269499998306856
+      },
+      "paraphrase": {
+        "n": 7,
+        "hit@1": 0.42857142857142855,
+        "hit@3": 0.42857142857142855,
+        "hit@5": 0.42857142857142855,
+        "mrr@10": 0.42857142857142855,
+        "latency_mean_s": 0.018850942859509296,
+        "latency_p95_s": 0.02065970000694506
+      },
+      "multilingual": {
+        "n": 5,
+        "hit@1": 0.0,
+        "hit@3": 0.6,
+        "hit@5": 0.6,
+        "mrr@10": 0.2533333333333333,
+        "latency_mean_s": 0.017702719997032546,
+        "latency_p95_s": 0.01915190000727307
+      }
+    },
+    "dense": {
+      "all": {
+        "n": 50,
+        "hit@1": 0.48,
+        "hit@3": 0.76,
+        "hit@5": 0.82,
+        "mrr@10": 0.6280793650793651,
+        "latency_mean_s": 0.015257200000341982,
+        "latency_p95_s": 0.017174900000100024
+      },
+      "direct": {
+        "n": 38,
+        "hit@1": 0.5,
+        "hit@3": 0.8421052631578947,
+        "hit@5": 0.8947368421052632,
+        "mrr@10": 0.6697368421052632,
+        "latency_mean_s": 0.015064526316372825,
+        "latency_p95_s": 0.01663840000401251
+      },
+      "paraphrase": {
+        "n": 7,
+        "hit@1": 0.2857142857142857,
+        "hit@3": 0.42857142857142855,
+        "hit@5": 0.42857142857142855,
+        "mrr@10": 0.3934240362811791,
+        "latency_mean_s": 0.01623179999920207,
+        "latency_p95_s": 0.017174900000100024
+      },
+      "multilingual": {
+        "n": 5,
+        "hit@1": 0.6,
+        "hit@3": 0.6,
+        "hit@5": 0.8,
+        "mrr@10": 0.64,
+        "latency_mean_s": 0.01535708000010345,
+        "latency_p95_s": 0.01608210000267718
+      }
+    },
+    "bm25": {
+      "all": {
+        "n": 50,
+        "hit@1": 0.5,
+        "hit@3": 0.66,
+        "hit@5": 0.7,
+        "mrr@10": 0.5870000000000001,
+        "latency_mean_s": 0.0007792339989100582,
+        "latency_p95_s": 0.001130599994212389
+      },
+      "direct": {
+        "n": 38,
+        "hit@1": 0.6052631578947368,
+        "hit@3": 0.8157894736842105,
+        "hit@5": 0.868421052631579,
+        "mrr@10": 0.7197368421052632,
+        "latency_mean_s": 0.0007468394729872479,
+        "latency_p95_s": 0.0009979999886127189
+      },
+      "paraphrase": {
+        "n": 7,
+        "hit@1": 0.2857142857142857,
+        "hit@3": 0.2857142857142857,
+        "hit@5": 0.2857142857142857,
+        "mrr@10": 0.2857142857142857,
+        "latency_mean_s": 0.0009586714253860659,
+        "latency_p95_s": 0.0011569999915082008
+      },
+      "multilingual": {
+        "n": 5,
+        "hit@1": 0.0,
+        "hit@3": 0.0,
+        "hit@5": 0.0,
+        "mrr@10": 0.0,
+        "latency_mean_s": 0.0007742199988570065,
+        "latency_p95_s": 0.001097399988793768
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "R85",
+        "R87",
+        "A58",
+        "R88"
+      ],
+      "latency_s": 1.1495378999970853
+    },
+    {
+      "id": "q02",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 3,
+      "top5": [
+        "R85",
+        "A33",
+        "A34",
+        "R86",
+        "A19"
+      ],
+      "latency_s": 1.2212181000068085
+    },
+    {
+      "id": "q03",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 3,
+      "top5": [
+        "R46",
+        "R40",
+        "A6",
+        "R50",
+        "R47"
+      ],
+      "latency_s": 1.114041200009524
+    },
+    {
+      "id": "q04",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A7",
+        "R42",
+        "R65",
+        "A17",
+        "R32"
+      ],
+      "latency_s": 1.154963000008138
+    },
+    {
+      "id": "q05",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A8",
+        "R38",
+        "R65",
+        "R62",
+        "R32"
+      ],
+      "latency_s": 1.0037530999979936
+    },
+    {
+      "id": "q06",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A9",
+        "R53",
+        "R51",
+        "R54",
+        "A22"
+      ],
+      "latency_s": 1.2561128999950597
+    },
+    {
+      "id": "q07",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A17",
+        "R65",
+        "R156",
+        "R66",
+        "A18"
+      ],
+      "latency_s": 1.5741469000058714
+    },
+    {
+      "id": "q08",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "R68",
+        "R156",
+        "R63",
+        "A15"
+      ],
+      "latency_s": 1.0825783000036608
+    },
+    {
+      "id": "q09",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A21",
+        "R70",
+        "R47",
+        "R69",
+        "R38"
+      ],
+      "latency_s": 1.1801820999971824
+    },
+    {
+      "id": "q10",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A22",
+        "R71",
+        "A47",
+        "R68",
+        "A15"
+      ],
+      "latency_s": 1.2748214999883203
+    },
+    {
+      "id": "q11",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 2,
+      "top5": [
+        "R59",
+        "A12",
+        "A14",
+        "A36",
+        "R64"
+      ],
+      "latency_s": 1.1531709999981103
+    },
+    {
+      "id": "q12",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "A12",
+        "R59",
+        "R64",
+        "A57"
+      ],
+      "latency_s": 1.239815399996587
+    },
+    {
+      "id": "q13",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 2,
+      "top5": [
+        "R61",
+        "A13",
+        "R63",
+        "R70",
+        "R35"
+      ],
+      "latency_s": 1.4458753000071738
+    },
+    {
+      "id": "q14",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 5,
+      "top5": [
+        "R61",
+        "R60",
+        "R64",
+        "A15",
+        "A14"
+      ],
+      "latency_s": 1.4337136999965878
+    },
+    {
+      "id": "q15",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "R63",
+        "R59",
+        "A20",
+        "A16"
+      ],
+      "latency_s": 1.1639265999983763
+    },
+    {
+      "id": "q16",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A16",
+        "R71",
+        "A5",
+        "R39",
+        "R108"
+      ],
+      "latency_s": 1.6032192999991821
+    },
+    {
+      "id": "q17",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A18",
+        "R51",
+        "R67",
+        "R156",
+        "A85"
+      ],
+      "latency_s": 1.3975157999957446
+    },
+    {
+      "id": "q18",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 2,
+      "top5": [
+        "R91",
+        "A35",
+        "R90",
+        "R84"
+      ],
+      "latency_s": 0.943559199993615
+    },
+    {
+      "id": "q19",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A37",
+        "R78",
+        "A35",
+        "A39"
+      ],
+      "latency_s": 0.8191289999958826
+    },
+    {
+      "id": "q20",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A39",
+        "A38",
+        "A37",
+        "A57"
+      ],
+      "latency_s": 0.7632664999982808
+    },
+    {
+      "id": "q21",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "A85",
+        "R13",
+        "R153"
+      ],
+      "latency_s": 1.4034006000001682
+    },
+    {
+      "id": "q22",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A25",
+        "R78",
+        "R108",
+        "A37",
+        "A47"
+      ],
+      "latency_s": 1.0691840999934357
+    },
+    {
+      "id": "q23",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 3,
+      "top5": [
+        "R81",
+        "R109",
+        "A28",
+        "R36",
+        "A46"
+      ],
+      "latency_s": 1.0791545999964
+    },
+    {
+      "id": "q24",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": null,
+      "top5": [
+        "R78",
+        "R83",
+        "A35",
+        "A25",
+        "R156"
+      ],
+      "latency_s": 1.4666803000000073
+    },
+    {
+      "id": "q25",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A5",
+        "R39",
+        "R2",
+        "R60",
+        "R46"
+      ],
+      "latency_s": 1.211502299993299
+    },
+    {
+      "id": "q26",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A4",
+        "R51",
+        "R19",
+        "R35",
+        "R158"
+      ],
+      "latency_s": 1.594342999989749
+    },
+    {
+      "id": "q27",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 2,
+      "top5": [
+        "R28",
+        "A4",
+        "R29",
+        "A89",
+        "A25"
+      ],
+      "latency_s": 1.368640000000596
+    },
+    {
+      "id": "q28",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": null,
+      "top5": [
+        "R23",
+        "R9",
+        "R153",
+        "R10",
+        "R78"
+      ],
+      "latency_s": 1.34666159999324
+    },
+    {
+      "id": "q29",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A27",
+        "R80",
+        "R139",
+        "A82",
+        "A68"
+      ],
+      "latency_s": 1.2468622000014875
+    },
+    {
+      "id": "q30",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A45",
+        "A49",
+        "R108",
+        "R103"
+      ],
+      "latency_s": 1.0377358999976423
+    },
+    {
+      "id": "q31",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 3,
+      "top5": [
+        "R108",
+        "A49",
+        "A46",
+        "A45",
+        "R107"
+      ],
+      "latency_s": 1.1247537999879569
+    },
+    {
+      "id": "q32",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A49",
+        "A46",
+        "R108",
+        "R112",
+        "R107"
+      ],
+      "latency_s": 1.2573928000056185
+    },
+    {
+      "id": "q33",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A83",
+        "R148",
+        "R150",
+        "R152"
+      ],
+      "latency_s": 0.9329953000124078
+    },
+    {
+      "id": "q34",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A82",
+        "R146",
+        "R148",
+        "R142",
+        "R150"
+      ],
+      "latency_s": 1.2651547999994364
+    },
+    {
+      "id": "q35",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A77",
+        "R141",
+        "A80",
+        "R142",
+        "R124"
+      ],
+      "latency_s": 1.2181318999937503
+    },
+    {
+      "id": "q36",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": null,
+      "top5": [
+        "A62",
+        "A68",
+        "A57",
+        "A35",
+        "R116"
+      ],
+      "latency_s": 1.3383755999966525
+    },
+    {
+      "id": "q37",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A26",
+        "R79",
+        "A28",
+        "A4",
+        "R36"
+      ],
+      "latency_s": 1.4904034000064712
+    },
+    {
+      "id": "q38",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A89",
+        "R156",
+        "R162",
+        "A9",
+        "R62"
+      ],
+      "latency_s": 1.102582399995299
+    },
+    {
+      "id": "q39",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": null,
+      "top5": [
+        "R18",
+        "R14",
+        "R112",
+        "R154",
+        "R65"
+      ],
+      "latency_s": 1.089225499992608
+    },
+    {
+      "id": "q40",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A10",
+        "A30",
+        "R80",
+        "R97",
+        "A27"
+      ],
+      "latency_s": 1.3566681999946013
+    },
+    {
+      "id": "q41",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A99",
+        "A96",
+        "R172",
+        "R17",
+        "R89"
+      ],
+      "latency_s": 1.2506551999977091
+    },
+    {
+      "id": "q42",
+      "type": "direct",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A88",
+        "R155",
+        "R19",
+        "R164",
+        "A6"
+      ],
+      "latency_s": 1.1050732000003336
+    },
+    {
+      "id": "q43",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "R32",
+        "R42",
+        "R43",
+        "R71",
+        "A7"
+      ],
+      "latency_s": 1.1486125999945216
+    },
+    {
+      "id": "q44",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "R40",
+        "A40",
+        "R80"
+      ],
+      "latency_s": 1.0748562999942806
+    },
+    {
+      "id": "q45",
+      "type": "paraphrase",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A34",
+        "A32",
+        "R64",
+        "A68",
+        "R23"
+      ],
+      "latency_s": 1.3265888000023551
+    },
+    {
+      "id": "q46",
+      "type": "multilingual",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "R85",
+        "R87",
+        "R86",
+        "R88"
+      ],
+      "latency_s": 1.3056705000053626
+    },
+    {
+      "id": "q47",
+      "type": "multilingual",
+      "mode": "hybrid_rerank",
+      "rank": null,
+      "top5": [
+        "R166",
+        "R137",
+        "R13",
+        "A66",
+        "R15"
+      ],
+      "latency_s": 1.3860579999891343
+    },
+    {
+      "id": "q48",
+      "type": "multilingual",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A83",
+        "A84"
+      ],
+      "latency_s": 1.195896699995501
+    },
+    {
+      "id": "q49",
+      "type": "multilingual",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A17",
+        "A20",
+        "A15",
+        "A7",
+        "R65"
+      ],
+      "latency_s": 1.3035221999889472
+    },
+    {
+      "id": "q50",
+      "type": "multilingual",
+      "mode": "hybrid_rerank",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "A17",
+        "R15",
+        "R1",
+        "R111"
+      ],
+      "latency_s": 1.3077932000014698
+    },
+    {
+      "id": "q01",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "A34",
+        "R87",
+        "R85",
+        "R86"
+      ],
+      "latency_s": 0.026269499998306856
+    },
+    {
+      "id": "q02",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A34",
+        "R86",
+        "A33",
+        "R87",
+        "R85"
+      ],
+      "latency_s": 0.03608150000218302
+    },
+    {
+      "id": "q03",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 6,
+      "top5": [
+        "R40",
+        "R50",
+        "R46",
+        "R45",
+        "R47"
+      ],
+      "latency_s": 0.024689199999556877
+    },
+    {
+      "id": "q04",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A7",
+        "R42",
+        "R65",
+        "R43",
+        "R33"
+      ],
+      "latency_s": 0.021440199998323806
+    },
+    {
+      "id": "q05",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A8",
+        "R32",
+        "R21",
+        "R38",
+        "R65"
+      ],
+      "latency_s": 0.029119900005753152
+    },
+    {
+      "id": "q06",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A9",
+        "A22",
+        "R53",
+        "R51",
+        "R71"
+      ],
+      "latency_s": 0.017525000002933666
+    },
+    {
+      "id": "q07",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A17",
+        "R46",
+        "R65",
+        "R69",
+        "R66"
+      ],
+      "latency_s": 0.017039099999237806
+    },
+    {
+      "id": "q08",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "R68",
+        "A14",
+        "A13",
+        "R63"
+      ],
+      "latency_s": 0.017453399996156804
+    },
+    {
+      "id": "q09",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A21",
+        "R70",
+        "R47",
+        "R26",
+        "R38"
+      ],
+      "latency_s": 0.016174600008525886
+    },
+    {
+      "id": "q10",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A22",
+        "R71",
+        "A15",
+        "R68",
+        "A14"
+      ],
+      "latency_s": 0.017622999992454425
+    },
+    {
+      "id": "q11",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R59",
+        "A12",
+        "R63",
+        "A15",
+        "R68"
+      ],
+      "latency_s": 0.018150000003515743
+    },
+    {
+      "id": "q12",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "A12",
+        "R59",
+        "R63",
+        "R64"
+      ],
+      "latency_s": 0.016017400004784577
+    },
+    {
+      "id": "q13",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R61",
+        "A13",
+        "R35",
+        "R26",
+        "R39"
+      ],
+      "latency_s": 0.017791899997973815
+    },
+    {
+      "id": "q14",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "R61",
+        "R86",
+        "R35",
+        "R57",
+        "R46"
+      ],
+      "latency_s": 0.017796000000089407
+    },
+    {
+      "id": "q15",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R63",
+        "A15",
+        "A18",
+        "A16",
+        "R68"
+      ],
+      "latency_s": 0.016960099994321354
+    },
+    {
+      "id": "q16",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R39",
+        "A16",
+        "R86",
+        "A5",
+        "A4"
+      ],
+      "latency_s": 0.01754169999912847
+    },
+    {
+      "id": "q17",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A18",
+        "R67",
+        "R68",
+        "A19",
+        "A15"
+      ],
+      "latency_s": 0.016697600003681146
+    },
+    {
+      "id": "q18",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A35",
+        "R91",
+        "R90"
+      ],
+      "latency_s": 0.015847499991650693
+    },
+    {
+      "id": "q19",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A37",
+        "A38"
+      ],
+      "latency_s": 0.015356999996583909
+    },
+    {
+      "id": "q20",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "A38",
+        "A39",
+        "A37"
+      ],
+      "latency_s": 0.018408999996609055
+    },
+    {
+      "id": "q21",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R158",
+        "R82",
+        "R18",
+        "R97"
+      ],
+      "latency_s": 0.018737499995040707
+    },
+    {
+      "id": "q22",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R78",
+        "A25",
+        "R7",
+        "A37",
+        "A47"
+      ],
+      "latency_s": 0.01853139999730047
+    },
+    {
+      "id": "q23",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A28",
+        "R109",
+        "R81",
+        "A37",
+        "R146"
+      ],
+      "latency_s": 0.018609799997648224
+    },
+    {
+      "id": "q24",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 8,
+      "top5": [
+        "R83",
+        "R78",
+        "A5",
+        "A10",
+        "R75"
+      ],
+      "latency_s": 0.019341999999596737
+    },
+    {
+      "id": "q25",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A5",
+        "R72",
+        "A10",
+        "A2",
+        "R60"
+      ],
+      "latency_s": 0.017286200003582053
+    },
+    {
+      "id": "q26",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 4,
+      "top5": [
+        "A9",
+        "R65",
+        "R68",
+        "A4",
+        "R61"
+      ],
+      "latency_s": 0.015178500005276874
+    },
+    {
+      "id": "q27",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 3,
+      "top5": [
+        "R28",
+        "R29",
+        "A4",
+        "A25",
+        "A89"
+      ],
+      "latency_s": 0.017637400000239722
+    },
+    {
+      "id": "q28",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "R18",
+        "R78",
+        "R16",
+        "R27",
+        "A35"
+      ],
+      "latency_s": 0.01847920000727754
+    },
+    {
+      "id": "q29",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "A2",
+        "A93",
+        "A68",
+        "R139",
+        "R19"
+      ],
+      "latency_s": 0.02065970000694506
+    },
+    {
+      "id": "q30",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A45",
+        "A49",
+        "R103",
+        "A15",
+        "R114"
+      ],
+      "latency_s": 0.01614440001139883
+    },
+    {
+      "id": "q31",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "A45",
+        "A46",
+        "A49",
+        "R108",
+        "R107"
+      ],
+      "latency_s": 0.01562670001294464
+    },
+    {
+      "id": "q32",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A49",
+        "A46",
+        "R108",
+        "A15",
+        "A45"
+      ],
+      "latency_s": 0.01691930000379216
+    },
+    {
+      "id": "q33",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R151",
+        "A83",
+        "R150",
+        "R148"
+      ],
+      "latency_s": 0.015225999988615513
+    },
+    {
+      "id": "q34",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A82",
+        "R146",
+        "A83",
+        "R148",
+        "A62"
+      ],
+      "latency_s": 0.016500099998665974
+    },
+    {
+      "id": "q35",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A77",
+        "A80",
+        "R141",
+        "R142",
+        "A15"
+      ],
+      "latency_s": 0.01536409999243915
+    },
+    {
+      "id": "q36",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "A62",
+        "R116",
+        "R135",
+        "R92",
+        "R124"
+      ],
+      "latency_s": 0.0166315999958897
+    },
+    {
+      "id": "q37",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A26",
+        "R79",
+        "R50",
+        "R126",
+        "R36"
+      ],
+      "latency_s": 0.01591220000409521
+    },
+    {
+      "id": "q38",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R156",
+        "A89",
+        "R162",
+        "R62",
+        "A9"
+      ],
+      "latency_s": 0.01609239999379497
+    },
+    {
+      "id": "q39",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "R27",
+        "R16",
+        "R160",
+        "R14",
+        "R158"
+      ],
+      "latency_s": 0.01837340000201948
+    },
+    {
+      "id": "q40",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A10",
+        "R91",
+        "R97",
+        "A6",
+        "A30"
+      ],
+      "latency_s": 0.01798370000324212
+    },
+    {
+      "id": "q41",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "R171",
+        "R17",
+        "A96",
+        "R172",
+        "A92"
+      ],
+      "latency_s": 0.01637250000203494
+    },
+    {
+      "id": "q42",
+      "type": "direct",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A88",
+        "R164",
+        "R10",
+        "R19",
+        "R155"
+      ],
+      "latency_s": 0.01942510000662878
+    },
+    {
+      "id": "q43",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "R32",
+        "R42",
+        "R43",
+        "A7",
+        "R171"
+      ],
+      "latency_s": 0.018213000003015622
+    },
+    {
+      "id": "q44",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "A57",
+        "A40",
+        "R45"
+      ],
+      "latency_s": 0.019323200001963414
+    },
+    {
+      "id": "q45",
+      "type": "paraphrase",
+      "mode": "hybrid",
+      "rank": 1,
+      "top5": [
+        "A34",
+        "R39",
+        "R23",
+        "A88",
+        "R66"
+      ],
+      "latency_s": 0.020276499999454245
+    },
+    {
+      "id": "q46",
+      "type": "multilingual",
+      "mode": "hybrid",
+      "rank": 3,
+      "top5": [
+        "R13",
+        "R1",
+        "A33",
+        "R2",
+        "R85"
+      ],
+      "latency_s": 0.017179000002215616
+    },
+    {
+      "id": "q47",
+      "type": "multilingual",
+      "mode": "hybrid",
+      "rank": null,
+      "top5": [
+        "R149",
+        "A42",
+        "R1",
+        "A57",
+        "R2"
+      ],
+      "latency_s": 0.01803769999241922
+    },
+    {
+      "id": "q48",
+      "type": "multilingual",
+      "mode": "hybrid",
+      "rank": 2,
+      "top5": [
+        "R1",
+        "A83",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "latency_s": 0.017662499987636693
+    },
+    {
+      "id": "q49",
+      "type": "multilingual",
+      "mode": "hybrid",
+      "rank": 10,
+      "top5": [
+        "R1",
+        "A13",
+        "R2",
+        "A14",
+        "R3"
+      ],
+      "latency_s": 0.01915190000727307
+    },
+    {
+      "id": "q50",
+      "type": "multilingual",
+      "mode": "hybrid",
+      "rank": 3,
+      "top5": [
+        "R13",
+        "R1",
+        "A20",
+        "R2",
+        "A49"
+      ],
+      "latency_s": 0.016482499995618127
+    },
+    {
+      "id": "q01",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "R85",
+        "R87",
+        "A34",
+        "R86"
+      ],
+      "latency_s": 0.016525900005945005
+    },
+    {
+      "id": "q02",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 3,
+      "top5": [
+        "R86",
+        "A33",
+        "A34",
+        "A14",
+        "R57"
+      ],
+      "latency_s": 0.014780399986193515
+    },
+    {
+      "id": "q03",
+      "type": "direct",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "R46",
+        "R40",
+        "R47",
+        "R50",
+        "R45"
+      ],
+      "latency_s": 0.013577000005170703
+    },
+    {
+      "id": "q04",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A7",
+        "R33",
+        "R65",
+        "R42",
+        "R40"
+      ],
+      "latency_s": 0.01358099999197293
+    },
+    {
+      "id": "q05",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A8",
+        "R32",
+        "R38",
+        "R65",
+        "R58"
+      ],
+      "latency_s": 0.013893900002585724
+    },
+    {
+      "id": "q06",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A9",
+        "R51",
+        "R53",
+        "R54",
+        "A22"
+      ],
+      "latency_s": 0.013429800004814751
+    },
+    {
+      "id": "q07",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R66",
+        "A17",
+        "R39",
+        "R65",
+        "R49"
+      ],
+      "latency_s": 0.013828399998601526
+    },
+    {
+      "id": "q08",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "R68",
+        "A80",
+        "R63",
+        "A14"
+      ],
+      "latency_s": 0.013465800002450123
+    },
+    {
+      "id": "q09",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R70",
+        "A21",
+        "R47",
+        "R69",
+        "R38"
+      ],
+      "latency_s": 0.014111900003626943
+    },
+    {
+      "id": "q10",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R71",
+        "A22",
+        "A14",
+        "A15",
+        "R68"
+      ],
+      "latency_s": 0.016057300003012642
+    },
+    {
+      "id": "q11",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A12",
+        "R63",
+        "R64",
+        "R59",
+        "A14"
+      ],
+      "latency_s": 0.01465019999886863
+    },
+    {
+      "id": "q12",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "A12",
+        "R64",
+        "R68",
+        "R57"
+      ],
+      "latency_s": 0.01550870000210125
+    },
+    {
+      "id": "q13",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 5,
+      "top5": [
+        "R61",
+        "R39",
+        "R60",
+        "R63",
+        "A13"
+      ],
+      "latency_s": 0.015725100005511194
+    },
+    {
+      "id": "q14",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 6,
+      "top5": [
+        "R61",
+        "R57",
+        "R64",
+        "R86",
+        "A13"
+      ],
+      "latency_s": 0.01443600001221057
+    },
+    {
+      "id": "q15",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R63",
+        "A15",
+        "A21",
+        "A80",
+        "A20"
+      ],
+      "latency_s": 0.01637460000347346
+    },
+    {
+      "id": "q16",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 4,
+      "top5": [
+        "R71",
+        "R39",
+        "R18",
+        "A16",
+        "R83"
+      ],
+      "latency_s": 0.015011800001957454
+    },
+    {
+      "id": "q17",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A18",
+        "R67",
+        "R69",
+        "R33",
+        "R71"
+      ],
+      "latency_s": 0.014578100002836436
+    },
+    {
+      "id": "q18",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R90",
+        "A35",
+        "R91",
+        "R92"
+      ],
+      "latency_s": 0.01412039999559056
+    },
+    {
+      "id": "q19",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A37",
+        "A38",
+        "A39"
+      ],
+      "latency_s": 0.01571019999391865
+    },
+    {
+      "id": "q20",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A39",
+        "A37",
+        "A38"
+      ],
+      "latency_s": 0.014138600003207102
+    },
+    {
+      "id": "q21",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 3,
+      "top5": [
+        "R97",
+        "R20",
+        "A30",
+        "R45",
+        "R158"
+      ],
+      "latency_s": 0.014305299991974607
+    },
+    {
+      "id": "q22",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A25",
+        "R78",
+        "A37",
+        "R7"
+      ],
+      "latency_s": 0.014205999992555007
+    },
+    {
+      "id": "q23",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A28",
+        "R81",
+        "R109",
+        "R146",
+        "R82"
+      ],
+      "latency_s": 0.014174699987052009
+    },
+    {
+      "id": "q24",
+      "type": "direct",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "R19",
+        "R83",
+        "R73",
+        "R88",
+        "R53"
+      ],
+      "latency_s": 0.014658200001576915
+    },
+    {
+      "id": "q25",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R39",
+        "A5",
+        "R46",
+        "R4",
+        "R60"
+      ],
+      "latency_s": 0.01472279999870807
+    },
+    {
+      "id": "q26",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A4",
+        "R34",
+        "R154",
+        "A9",
+        "A5"
+      ],
+      "latency_s": 0.013982899996335618
+    },
+    {
+      "id": "q27",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 3,
+      "top5": [
+        "R28",
+        "R29",
+        "A4",
+        "A25",
+        "R26"
+      ],
+      "latency_s": 0.01418500000727363
+    },
+    {
+      "id": "q28",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "A35",
+        "A70",
+        "R18",
+        "R14",
+        "R172"
+      ],
+      "latency_s": 0.015727499994682148
+    },
+    {
+      "id": "q29",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": 7,
+      "top5": [
+        "A68",
+        "R139",
+        "A75",
+        "R140",
+        "R13"
+      ],
+      "latency_s": 0.0163167999999132
+    },
+    {
+      "id": "q30",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A45",
+        "R103",
+        "R107",
+        "A46",
+        "A49"
+      ],
+      "latency_s": 0.015556199999991804
+    },
+    {
+      "id": "q31",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A46",
+        "A49",
+        "A45",
+        "R108",
+        "R102"
+      ],
+      "latency_s": 0.01663840000401251
+    },
+    {
+      "id": "q32",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 3,
+      "top5": [
+        "R108",
+        "A46",
+        "A49",
+        "R107",
+        "R102"
+      ],
+      "latency_s": 0.018405800001346506
+    },
+    {
+      "id": "q33",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A83",
+        "R151",
+        "R150",
+        "R148"
+      ],
+      "latency_s": 0.016406099995947443
+    },
+    {
+      "id": "q34",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R146",
+        "A82",
+        "R142",
+        "A83",
+        "R65"
+      ],
+      "latency_s": 0.018110600009094924
+    },
+    {
+      "id": "q35",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "A80",
+        "A77",
+        "R141",
+        "R142",
+        "R131"
+      ],
+      "latency_s": 0.015750600010505877
+    },
+    {
+      "id": "q36",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "R124",
+        "R122",
+        "R127",
+        "R131",
+        "R108"
+      ],
+      "latency_s": 0.01649409999663476
+    },
+    {
+      "id": "q37",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A26",
+        "R126",
+        "R50",
+        "A62",
+        "R79"
+      ],
+      "latency_s": 0.01573909999569878
+    },
+    {
+      "id": "q38",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R156",
+        "A89",
+        "R162",
+        "R62",
+        "A9"
+      ],
+      "latency_s": 0.015856999991228804
+    },
+    {
+      "id": "q39",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": 9,
+      "top5": [
+        "R18",
+        "R27",
+        "R14",
+        "A9",
+        "R47"
+      ],
+      "latency_s": 0.016159400009200908
+    },
+    {
+      "id": "q40",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A10",
+        "R97",
+        "R20",
+        "R91",
+        "R50"
+      ],
+      "latency_s": 0.015494100007344969
+    },
+    {
+      "id": "q41",
+      "type": "direct",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "R17",
+        "R172",
+        "R154",
+        "A2",
+        "R19"
+      ],
+      "latency_s": 0.015028699999675155
+    },
+    {
+      "id": "q42",
+      "type": "direct",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A88",
+        "R155",
+        "R164",
+        "R10",
+        "R19"
+      ],
+      "latency_s": 0.015725400007795542
+    },
+    {
+      "id": "q43",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "R32",
+        "R42",
+        "R171",
+        "R43",
+        "A7"
+      ],
+      "latency_s": 0.015349199995398521
+    },
+    {
+      "id": "q44",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "R45",
+        "R62",
+        "R97"
+      ],
+      "latency_s": 0.016400699998484924
+    },
+    {
+      "id": "q45",
+      "type": "paraphrase",
+      "mode": "dense",
+      "rank": 2,
+      "top5": [
+        "R66",
+        "A34",
+        "R39",
+        "A19",
+        "R87"
+      ],
+      "latency_s": 0.017174900000100024
+    },
+    {
+      "id": "q46",
+      "type": "multilingual",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "R85",
+        "A5",
+        "R65",
+        "A56"
+      ],
+      "latency_s": 0.01588199999241624
+    },
+    {
+      "id": "q47",
+      "type": "multilingual",
+      "mode": "dense",
+      "rank": null,
+      "top5": [
+        "A42",
+        "A57",
+        "A46",
+        "A33",
+        "A43"
+      ],
+      "latency_s": 0.015072600013809279
+    },
+    {
+      "id": "q48",
+      "type": "multilingual",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A83",
+        "A54",
+        "A84"
+      ],
+      "latency_s": 0.01509319999604486
+    },
+    {
+      "id": "q49",
+      "type": "multilingual",
+      "mode": "dense",
+      "rank": 5,
+      "top5": [
+        "A13",
+        "A14",
+        "A20",
+        "A15",
+        "A17"
+      ],
+      "latency_s": 0.01608210000267718
+    },
+    {
+      "id": "q50",
+      "type": "multilingual",
+      "mode": "dense",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "A49",
+        "R108",
+        "R111",
+        "A48"
+      ],
+      "latency_s": 0.014655499995569699
+    },
+    {
+      "id": "q01",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A33",
+        "A34",
+        "R87",
+        "R86",
+        "R85"
+      ],
+      "latency_s": 0.001130599994212389
+    },
+    {
+      "id": "q02",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A34",
+        "A33",
+        "A19",
+        "R87",
+        "R86"
+      ],
+      "latency_s": 0.00106229999801144
+    },
+    {
+      "id": "q03",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 8,
+      "top5": [
+        "R50",
+        "R40",
+        "R65",
+        "R46",
+        "R45"
+      ],
+      "latency_s": 0.0008622000023024157
+    },
+    {
+      "id": "q04",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A7",
+        "R42",
+        "A13",
+        "A14",
+        "R43"
+      ],
+      "latency_s": 0.0006951000104891136
+    },
+    {
+      "id": "q05",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A8",
+        "R32",
+        "A7",
+        "R21",
+        "R33"
+      ],
+      "latency_s": 0.000905699998838827
+    },
+    {
+      "id": "q06",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A9",
+        "A22",
+        "A47",
+        "A23",
+        "A30"
+      ],
+      "latency_s": 0.0007316999981412664
+    },
+    {
+      "id": "q07",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A17",
+        "R46",
+        "A21",
+        "R72",
+        "R26"
+      ],
+      "latency_s": 0.0006618000043090433
+    },
+    {
+      "id": "q08",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A20",
+        "A13",
+        "A14",
+        "R68",
+        "A16"
+      ],
+      "latency_s": 0.0007436000014422461
+    },
+    {
+      "id": "q09",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A21",
+        "R70",
+        "R47",
+        "R26",
+        "A15"
+      ],
+      "latency_s": 0.0008124000014504418
+    },
+    {
+      "id": "q10",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A22",
+        "R71",
+        "A47",
+        "A35",
+        "A20"
+      ],
+      "latency_s": 0.000992799992673099
+    },
+    {
+      "id": "q11",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 10,
+      "top5": [
+        "R59",
+        "R68",
+        "R134",
+        "A61",
+        "A28"
+      ],
+      "latency_s": 0.0008292999991681427
+    },
+    {
+      "id": "q12",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "A12",
+        "A57",
+        "A61",
+        "R59"
+      ],
+      "latency_s": 0.0008971999923232943
+    },
+    {
+      "id": "q13",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 3,
+      "top5": [
+        "R26",
+        "R35",
+        "A13",
+        "R61",
+        "R58"
+      ],
+      "latency_s": 0.0007372000109171495
+    },
+    {
+      "id": "q14",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R61",
+        "R35",
+        "R46",
+        "R34",
+        "A4"
+      ],
+      "latency_s": 0.0008918999956222251
+    },
+    {
+      "id": "q15",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A15",
+        "R63",
+        "R164",
+        "A16",
+        "R59"
+      ],
+      "latency_s": 0.0006417999975383282
+    },
+    {
+      "id": "q16",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 3,
+      "top5": [
+        "A4",
+        "R35",
+        "A16",
+        "R39",
+        "R26"
+      ],
+      "latency_s": 0.0007276999967871234
+    },
+    {
+      "id": "q17",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A18",
+        "A19",
+        "A15",
+        "R46",
+        "A16"
+      ],
+      "latency_s": 0.0007362000033026561
+    },
+    {
+      "id": "q18",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A35",
+        "R91",
+        "R90"
+      ],
+      "latency_s": 0.0006399999983841553
+    },
+    {
+      "id": "q19",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A37",
+        "A38"
+      ],
+      "latency_s": 0.0006491999956779182
+    },
+    {
+      "id": "q20",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 2,
+      "top5": [
+        "A38",
+        "A39",
+        "A37",
+        "A57"
+      ],
+      "latency_s": 0.0005624999903375283
+    },
+    {
+      "id": "q21",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "A82",
+        "R33",
+        "A49"
+      ],
+      "latency_s": 0.0007012999994913116
+    },
+    {
+      "id": "q22",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 2,
+      "top5": [
+        "R78",
+        "A25",
+        "A47",
+        "R108",
+        "A11"
+      ],
+      "latency_s": 0.0006452999950852245
+    },
+    {
+      "id": "q23",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A28",
+        "R109",
+        "A37",
+        "R81",
+        "A46"
+      ],
+      "latency_s": 0.0006348000024445355
+    },
+    {
+      "id": "q24",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 2,
+      "top5": [
+        "R83",
+        "A32",
+        "A45",
+        "A35",
+        "A10"
+      ],
+      "latency_s": 0.0008033000049181283
+    },
+    {
+      "id": "q25",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A5",
+        "R108",
+        "A1",
+        "R12",
+        "R72"
+      ],
+      "latency_s": 0.000643299994408153
+    },
+    {
+      "id": "q26",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R68",
+        "R61",
+        "A34",
+        "A14",
+        "R65"
+      ],
+      "latency_s": 0.000563900000997819
+    },
+    {
+      "id": "q27",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 4,
+      "top5": [
+        "R28",
+        "R29",
+        "A56",
+        "A4",
+        "R80"
+      ],
+      "latency_s": 0.00040550000267103314
+    },
+    {
+      "id": "q28",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R78",
+        "R23",
+        "R64",
+        "R100",
+        "R18"
+      ],
+      "latency_s": 0.0011569999915082008
+    },
+    {
+      "id": "q29",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "A93",
+        "R19",
+        "R161",
+        "R167",
+        "R147"
+      ],
+      "latency_s": 0.0009807000024011359
+    },
+    {
+      "id": "q30",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A45",
+        "A15",
+        "R114",
+        "A49",
+        "R104"
+      ],
+      "latency_s": 0.0008175000111805275
+    },
+    {
+      "id": "q31",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 4,
+      "top5": [
+        "A45",
+        "A49",
+        "R108",
+        "A46"
+      ],
+      "latency_s": 0.0006875000108266249
+    },
+    {
+      "id": "q32",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A49",
+        "A15",
+        "R114",
+        "A46",
+        "R108"
+      ],
+      "latency_s": 0.0008862999966368079
+    },
+    {
+      "id": "q33",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 3,
+      "top5": [
+        "R151",
+        "R150",
+        "A83",
+        "R148",
+        "A42"
+      ],
+      "latency_s": 0.0004882999928668141
+    },
+    {
+      "id": "q34",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A82",
+        "R146",
+        "A83",
+        "R148",
+        "A62"
+      ],
+      "latency_s": 0.0008254999993368983
+    },
+    {
+      "id": "q35",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A77",
+        "R141",
+        "R142",
+        "A80",
+        "A79"
+      ],
+      "latency_s": 0.0005664999916916713
+    },
+    {
+      "id": "q36",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R92",
+        "A57",
+        "R63",
+        "A11",
+        "A37"
+      ],
+      "latency_s": 0.0010559000074863434
+    },
+    {
+      "id": "q37",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A26",
+        "R79",
+        "A4",
+        "A64",
+        "A12"
+      ],
+      "latency_s": 0.0008736000017961487
+    },
+    {
+      "id": "q38",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 2,
+      "top5": [
+        "R156",
+        "A89",
+        "R159",
+        "R162",
+        "A9"
+      ],
+      "latency_s": 0.0007881000055931509
+    },
+    {
+      "id": "q39",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "A57",
+        "R160",
+        "R16",
+        "R27",
+        "A99"
+      ],
+      "latency_s": 0.0008651999960420653
+    },
+    {
+      "id": "q40",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A10",
+        "A6",
+        "A30",
+        "R91",
+        "R75"
+      ],
+      "latency_s": 0.0007219999970402569
+    },
+    {
+      "id": "q41",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 8,
+      "top5": [
+        "R171",
+        "A96",
+        "A92",
+        "R129",
+        "R160"
+      ],
+      "latency_s": 0.00041799999598879367
+    },
+    {
+      "id": "q42",
+      "type": "direct",
+      "mode": "bm25",
+      "rank": 2,
+      "top5": [
+        "R164",
+        "A88",
+        "A6",
+        "R10",
+        "R19"
+      ],
+      "latency_s": 0.0009979999886127189
+    },
+    {
+      "id": "q43",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "R32",
+        "R42",
+        "R23",
+        "R71",
+        "A7"
+      ],
+      "latency_s": 0.0007378000009339303
+    },
+    {
+      "id": "q44",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": 1,
+      "top5": [
+        "A30",
+        "R82",
+        "A57",
+        "A40",
+        "A49"
+      ],
+      "latency_s": 0.0007778999861329794
+    },
+    {
+      "id": "q45",
+      "type": "paraphrase",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "A88",
+        "A47",
+        "A5",
+        "R61",
+        "R23"
+      ],
+      "latency_s": 0.0011361999931978062
+    },
+    {
+      "id": "q46",
+      "type": "multilingual",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "latency_s": 0.0008498999959556386
+    },
+    {
+      "id": "q47",
+      "type": "multilingual",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R149",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "latency_s": 0.0007039000047370791
+    },
+    {
+      "id": "q48",
+      "type": "multilingual",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "latency_s": 0.0007747000054223463
+    },
+    {
+      "id": "q49",
+      "type": "multilingual",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "latency_s": 0.001097399988793768
+    },
+    {
+      "id": "q50",
+      "type": "multilingual",
+      "mode": "bm25",
+      "rank": null,
+      "top5": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "latency_s": 0.00044519999937620014
+    }
+  ]
+}

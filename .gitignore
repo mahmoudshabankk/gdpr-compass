@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# generated at first run (rebuilt automatically by app.py)
+data/chroma/
+data/processed/
+
+# model weights are downloaded from Hugging Face Hub at runtime, never committed
+*.bin
+*.safetensors
+*.onnx
+
+.gradio/
+
+# build outputs too large for git (upload the video to YouTube/Drive)
+docs/build/video/
+docs/build/*.html
