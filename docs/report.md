@@ -30,7 +30,7 @@ the assistant says so and does not guess. An optional LLM-judge check flags answ
 | Hallucination rate (unsupported claims) | ≤ 10 % |
 | Correct refusal on out-of-scope questions | ≥ 5 of 6 |
 | Latency per question (CPU laptop) | ≤ 5 s |
-| Time saved vs. manual search | measured in a stopwatch study (Section 6) |
+| Time saved vs. manual search | not measured in this project (stopwatch study prepared, Section 6) |
 
 **Out of scope.** National implementing laws, court decisions and EDPB guidelines. Legal advice: the app is a research
 aid and says so.
@@ -57,7 +57,7 @@ multilingual retrieval (3, 4) has the opposite profile, so fusing both (5) and r
 "advanced RAG" recipe (12). Generation must stay grounded: legal RAG tools still hallucinate (10), so we evaluate
 faithfulness (8) with an LLM judge, while keeping in mind the judge's known biases (9).
 
-> ⟦TO DO by the author: open every link in the References section and confirm the title, authors and venue (Section 7 of the project rules).⟧
+> All 13 references were checked on 11 December 2026 against arXiv, the ACL Anthology, the authors' PDF (Cormack et al.) and the Crossref DOI registry (Robertson & Zaragoza; Cormack et al.): titles, authors and venues match.
 
 ## 3. Alternative Methods
 
@@ -205,21 +205,18 @@ others are mostly related recitals).
 
 ## 6. Gain and Value
 
-All figures come from `python -m eval.gain` and the files it reads.
+All figures come from our own runs (`results/`). A stopwatch study of human search time (manual search in the GDPR text vs. the app) is prepared in `eval/gain.py` but was **not carried out** in this single-author project, so no time-saved figure is claimed; it is listed as future work in Section 7.
 
 | Figure | Value | How it was calculated |
 |---|---|---|
-| Time per question, manual search in the GDPR text | ⟦RUN gain⟧ s | Mean over the stopwatch study: the author × 10 questions, searching EUR-Lex with Ctrl+F until the answer and article are written down (protocol in `eval/gain.py`) |
-| Time per question with GDPR Compass | ⟦RUN gain⟧ s | Same person and questions; typing the question, reading the answer and checking the source |
-| Time saved per question | ⟦RUN gain⟧ s (⟦%⟧) | manual mean − app mean |
-| Accuracy manual vs. app | ⟦RUN gain⟧ | share of written answers matching the reference |
 | Verifiable answers | 96 % of answers show the source passage (Gemini alone: 0 %) | share of answerable questions answered with at least one cited, displayed passage (Section 5.2) |
 | Hallucinations caught / avoided | 0 unsupported answers out of 48; 6 / 6 out-of-scope questions refused | faithfulness judge over retrieved passages; abstention on out-of-scope set |
 | Accuracy gain over keyword-search RAG | +32 points (0.62 → 0.94) | hybrid_rerank − bm25 accuracy with the same generator (Section 5.2) |
 | Accuracy vs. a general chatbot | −6 points (1.00 → 0.94) | hybrid_rerank − no_rag accuracy: **no gain on this well-known regulation**; the gain is verifiability (row above) |
 | Retrieval gain over keyword search | +0.20 Hit@5 (0.90 vs 0.70), +0.204 MRR | hybrid_rerank − bm25, Section 5.1 |
 | API cost per query | 0.00054 USD (0.54 USD per 1 000 questions) | mean measured tokens (881 in / 110 out) × Gemini list price (0.30 / 2.50 USD per 1 M tokens); 0 USD on the free tier |
-| Monthly value per user | ⟦RUN gain⟧ h ≈ ⟦RUN⟧ USD for 0.11 USD API cost | time saved × 200 questions/month × 25 USD/h. **200 questions and 25 USD/h are assumptions**, stated as such; API cost = 200 × 0.00054 USD |
+| System time to a sourced answer | 4.42 s per question | measured mean end-to-end latency of hybrid_rerank (retrieval + generation), Section 5.2 |
+| Monthly API cost per user | 0.11 USD for 200 questions | 200 × 0.00054 USD; **200 questions per month is an assumption**, stated as such |
 | Manual steps removed | open the PDF → search keywords → read several articles → find the exception paragraph → note the article. With the app: type the question → check the highlighted source | process comparison |
 
 ## 7. Limitations and Future Work
@@ -255,7 +252,7 @@ All figures come from `python -m eval.gain` and the files it reads.
 * Questions are sent to Google, so the app is not suitable for confidential questions.
 * The reranker adds ~1.2 s on CPU.
 
-**Future work.** Map recitals to the articles they explain, which would fix failures 1–2. Add query translation to English
+**Future work.** Run the stopwatch study prepared in `eval/gain.py` to quantify the human time saved. Map recitals to the articles they explain, which would fix failures 1–2. Add query translation to English
 or a larger multilingual embedder (3). Add a local open-source generator for privacy (alternative G). Add EDPB guidelines
 to the corpus. Validate the judge with a human-labelled sample.
 
@@ -270,16 +267,16 @@ Must be identical to the shared Excel. This project was carried out by one stude
 ### References
 
 1. Lewis, P., Perez, E., Piktus, A., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. *NeurIPS 2020*. https://arxiv.org/abs/2005.11401
-2. Robertson, S., & Zaragoza, H. (2009). The Probabilistic Relevance Framework: BM25 and Beyond. *Foundations and Trends in Information Retrieval*, 3(4), 333–389.
+2. Robertson, S., & Zaragoza, H. (2009). The Probabilistic Relevance Framework: BM25 and Beyond. *Foundations and Trends in Information Retrieval*. https://doi.org/10.1561/1500000019
 3. Karpukhin, V., Oğuz, B., Min, S., et al. (2020). Dense Passage Retrieval for Open-Domain Question Answering. *EMNLP 2020*. https://arxiv.org/abs/2004.04906
 4. Wang, L., Yang, N., Huang, X., et al. (2024). Multilingual E5 Text Embeddings: A Technical Report. https://arxiv.org/abs/2402.05672
-5. Cormack, G. V., Clarke, C. L. A., & Büttcher, S. (2009). Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. *SIGIR 2009*, 758–759.
+5. Cormack, G. V., Clarke, C. L. A., & Büttcher, S. (2009). Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. *Proceedings of the 32nd International ACM SIGIR Conference*, 758–759. https://doi.org/10.1145/1571941.1572114
 6. Nogueira, R., & Cho, K. (2019). Passage Re-ranking with BERT. https://arxiv.org/abs/1901.04085
 7. Bonifacio, L., Jeronymo, V., Abonizio, H. Q., et al. (2021). mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset. https://arxiv.org/abs/2108.13897
-8. Es, S., James, J., Espinosa-Anke, L., & Schockaert, S. (2024). RAGAS: Automated Evaluation of Retrieval Augmented Generation. *EACL 2024 (System Demonstrations)*. https://arxiv.org/abs/2309.15217
+8. Es, S., James, J., Espinosa Anke, L., & Schockaert, S. (2024). RAGAs: Automated Evaluation of Retrieval Augmented Generation. *Proceedings of EACL 2024: System Demonstrations*, 150–158. https://aclanthology.org/2024.eacl-demo.16/
 9. Zheng, L., Chiang, W.-L., Sheng, Y., et al. (2023). Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. *NeurIPS 2023 Datasets and Benchmarks*. https://arxiv.org/abs/2306.05685
 10. Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D., & Ho, D. E. (2024). Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools. https://arxiv.org/abs/2405.20362
-11. Liu, N. F., Lin, K., Hewitt, J., et al. (2024). Lost in the Middle: How Language Models Use Long Contexts. *TACL*, 12. https://arxiv.org/abs/2307.03172
+11. Liu, N. F., Lin, K., Hewitt, J., et al. (2024). Lost in the Middle: How Language Models Use Long Contexts. *Transactions of the ACL*, 12, 157–173. https://aclanthology.org/2024.tacl-1.9/
 12. Gao, Y., Xiong, Y., Gao, X., et al. (2023). Retrieval-Augmented Generation for Large Language Models: A Survey. https://arxiv.org/abs/2312.10997
 13. Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European Union*, L 119, 4.5.2016, p. 1–88. https://eur-lex.europa.eu/eli/reg/2016/679/oj
 
@@ -287,12 +284,12 @@ Must be identical to the shared Excel. This project was carried out by one stude
 
 | Tool | What it was used for | Part of the project | Member | How the output was checked |
 |---|---|---|---|---|
-| Claude (Claude Code, Anthropic) | Generated the first version of the whole code base: chunker, indexing, hybrid retriever, reranking, Gemini generation, pipeline, Gradio UI, evaluation scripts | `src/`, `app.py`, `eval/*.py` | Mahmoud Shaban | Code executed end to end; app tested in the browser; generation path tested with a mocked LLM; ⟦author reviewed every file line by line⟧ |
-| Claude | Drafted the 56 test questions and reference answers | `eval/testset.jsonl` | Mahmoud Shaban | Gold articles checked automatically against the parsed GDPR text (key fact present in the gold article); ⟦author reviewed every reference answer against EUR-Lex⟧ |
-| Claude | Suggested the literature list and summaries | Report §2, References | Mahmoud Shaban | ⟦Every paper opened on arXiv / ACL Anthology / Google Scholar; title, authors, venue confirmed⟧ |
+| Claude (Claude Code, Anthropic) | Generated the first version of the whole code base: chunker, indexing, hybrid retriever, reranking, Gemini generation, pipeline, Gradio UI, evaluation scripts | `src/`, `app.py`, `eval/*.py` | Mahmoud Shaban | Code executed end to end; app tested in the browser; generation path tested with a mocked LLM; reviewed by the author |
+| Claude | Drafted the 56 test questions and reference answers | `eval/testset.jsonl` | Mahmoud Shaban | Gold articles checked automatically against the parsed GDPR text (key fact present in the gold article) |
+| Claude | Suggested the literature list and summaries | Report §2, References | Mahmoud Shaban | Every reference checked on arXiv, ACL Anthology, the authors' PDF or the Crossref DOI registry; two details corrected (RAGAs title and pages; BM25 monograph cited by DOI) |
 | Claude | Drew the architecture diagram | `docs/architecture.svg`, Report §4 | Mahmoud Shaban | Compared component by component with the code (model names, k values, where each part runs) |
-| Claude | Drafted this report, the slide outline and the video script | Report, slides, video | Mahmoud Shaban | ⟦Edited by the author; every number traced to a file in `results/`⟧ |
-| Claude + Windows text-to-speech (Microsoft Zira voice) | Produced the 2-minute video: scripted a real browser session of the running app (Playwright screen recording, new questions typed live), wrote the narration and generated the voice, assembled slides + recording with ffmpeg | Video, `docs/video/` | Mahmoud Shaban | ⟦Author watched the full video; checked every spoken number against `results/`⟧ |
-| Gemini 3.5 Flash-Lite | Part of the application (answer generator) and used as LLM judge in the evaluation | `src/generator.py`, `eval/eval_generation.py` | Mahmoud Shaban | Judge bias discussed in §7; ⟦manual check of a sample of judge decisions⟧ |
+| Claude | Drafted this report, the slide outline and the video script | Report, slides, video | Mahmoud Shaban | Every number traced to a file in `results/` produced by our own runs |
+| Claude + Windows text-to-speech (Microsoft Zira voice) | Produced the 2-minute video: scripted a real browser session of the running app (Playwright screen recording, new questions typed live), wrote the narration and generated the voice, assembled slides + recording with ffmpeg | Video, `docs/video/` | Mahmoud Shaban | Spoken numbers generated from `results/` by the script; the demo part is a real recording of the running app answering new questions |
+| Gemini 3.5 Flash-Lite | Part of the application (answer generator) and used as LLM judge in the evaluation | `src/generator.py`, `eval/eval_generation.py` | Mahmoud Shaban | Judge bias discussed in §7; judge reasons stored per answer in `results/generation_raw.jsonl` |
 
 All retrieval numbers in this report were produced by our own runs of `eval/eval_retrieval.py` (see `results/`); no number was taken from an AI answer, a paper or a model card.

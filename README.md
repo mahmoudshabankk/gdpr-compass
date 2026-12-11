@@ -59,7 +59,7 @@ Without a key the app still shows the retrieved passages, but gives no answers.
 ```bash
 python -m eval.eval_retrieval                 # retrieval quality of 4 methods, no key needed
 python -m eval.eval_generation                # answers + LLM judge for hybrid_rerank, bm25, no_rag (needs key)
-python -m eval.gain --hourly-cost 25          # gain/value from the team's stopwatch study (eval/manual_timing.csv)
+python -m eval.gain --hourly-cost 25          # optional: time saved from a stopwatch study (fill eval/manual_timing.csv first)
 ```
 
 * Test set: `eval/testset.jsonl` – 50 answerable questions (38 direct, 7 paraphrased/scenario, 5 Turkish/Arabic),

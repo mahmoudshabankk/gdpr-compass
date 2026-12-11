@@ -179,7 +179,7 @@ def slides_html():
 <div class='card big'><div class='n'>{pct(g.get('answers_with_source_text_shown'))}</div>answers you can verify against the official text<br><small>Gemini alone: {pct(nr.get('answers_with_source_text_shown'))} · unsupported claims: {pct(g.get('hallucination_rate'))}</small></div>
 <div class='card big'><div class='n'>{'n/a' if acc_gain is None else f'{acc_gain * 100:+.0f} pts'}</div>answer accuracy vs. keyword-search RAG<br><small>{pct(b25.get('answer_accuracy'))} → {pct(g.get('answer_accuracy'))} · Hit@5 {r['bm25']['all']['hit@5']:.2f} → {r['hybrid_rerank']['all']['hit@5']:.2f}</small></div>
 <div class='card big'><div class='n'>{'n/a' if not g else f"${g['cost_per_query_usd']:.4f}"}</div>API cost per question<br><small>$0 on the free tier</small></div></div>
-<p class='note'>{'<br>'.join(html.escape(gain_txt).splitlines()) if gain_txt else 'Time saved per question: from our stopwatch study (manual search vs. app), see report §6.'}</p>
+<p class='note'>{'<br>'.join(html.escape(gain_txt).splitlines()) if gain_txt else 'Human time saved was not measured (stopwatch study prepared, report §6); figures above are measured.'}</p>
 <p class='note'>Every answer points to its article, so the user can check it in seconds instead of reading the regulation.</p></section>""")
 
     S.append(f"""<section><h3>Limitations &amp; failure example</h3><ul>
